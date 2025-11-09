@@ -1,0 +1,12 @@
+# Batch File Renaming Utility
+# No external dependencies required - uses Python standard library only!
+#
+# Python >= 3.6
+#
+# Standard library modules used:
+# - os
+# - re
+# - json
+# - datetime
+# - argparse
+# - pathlib
